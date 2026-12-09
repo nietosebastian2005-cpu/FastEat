@@ -21,10 +21,10 @@ Sistema móvil de pedidos digitales sin filas para las cafeterías del campus un
 | **Arquitectura** | MVVM en Java | Separación en `model`, `repository`, `viewmodel`, `ui` y `util`. |
 
 ## 4. Demostración Visual
-![imagen4.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen4.png.png)
-![imagen.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen.png.png)
-![imagen2.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen2.png.png)
-![imagen3.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen3.png.png)
+![imagen1](screenshots/imagen1.png)
+![imagen2](screenshots/imagen2.png)
+![imagen3](screenshots/imagen3.png)
+![imagen4](screenshots/imagen4.png)
 
 ## 5. Instrucciones de Compilación y Ejecución
 1. **Prerrequisitos:** Android Studio Ladybug o superior, JDK 17, Android SDK 26+ (Android 8.0) y archivo `google-services.json` en `app/`.
