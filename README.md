@@ -21,10 +21,10 @@ Sistema móvil de pedidos digitales sin filas para las cafeterías del campus un
 | **Arquitectura** | MVVM en Java | Separación en `model`, `repository`, `viewmodel`, `ui` y `util`. |
 
 ## 4. Demostración Visual
-![Captura de pantalla 2026-12-07 120940.png](../../OneDrive/Im%C3%A1genes/Screenshots/Captura%20de%20pantalla%202026-12-07%20120940.png)
-![Captura de pantalla 2026-12-07 141629.png](../../OneDrive/Im%C3%A1genes/Screenshots/Captura%20de%20pantalla%202026-12-07%20141629.png)
-![Captura de pantalla 2026-12-07 160335.png](../../OneDrive/Im%C3%A1genes/Screenshots/Captura%20de%20pantalla%202026-12-07%20160335.png)
-![Captura de pantalla 2026-12-07 160357.png](../../OneDrive/Im%C3%A1genes/Screenshots/Captura%20de%20pantalla%202026-12-07%20160357.png)
+![imagen4.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen4.png.png)
+![imagen.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen.png.png)
+![imagen2.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen2.png.png)
+![imagen3.png.png](../../OneDrive/Im%C3%A1genes/Screenshots/imagen3.png.png)
 
 ## 5. Instrucciones de Compilación y Ejecución
 1. **Prerrequisitos:** Android Studio Ladybug o superior, JDK 17, Android SDK 26+ (Android 8.0) y archivo `google-services.json` en `app/`.
